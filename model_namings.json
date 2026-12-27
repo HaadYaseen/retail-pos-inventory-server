@@ -1,0 +1,8402 @@
+[
+    {
+      "field": "otp",
+      "type": "string",
+      "name": "OTP Code",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "OTP Code"
+        },
+        {
+          "lng": "hinglish",
+          "name": "OTP Code"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "email",
+      "type": "string",
+      "name": "Email Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Email Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Email"
+        }
+      ],
+      "icon": "Mail"
+    },
+    {
+      "field": "createdAt",
+      "type": "date",
+      "name": "Created At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Bana"
+        }
+      ],
+      "icon": "CalendarPlus"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "organizationId",
+      "type": "string",
+      "name": "Organization ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization ID"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "organizationName",
+      "type": "string",
+      "name": "Organization Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Dukan / Company Ka Naam"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "organizationAddress",
+      "type": "string",
+      "name": "Organization Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Dukan Ka Address"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "organizationPhoneNumber",
+      "type": "string",
+      "name": "Phone Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Phone Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Phone Number"
+        }
+      ],
+      "icon": "Phone"
+    },
+    {
+      "field": "organizationEmail",
+      "type": "string",
+      "name": "Email Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Email Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Email"
+        }
+      ],
+      "icon": "Mail"
+    },
+    {
+      "field": "isActive",
+      "type": "boolean",
+      "name": "Is Active",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Active"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Active Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "organizationLogo",
+      "type": "string",
+      "name": "Organization Logo",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization Logo"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Logo"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "subscriptionType",
+      "type": "string",
+      "name": "Subscription Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Subscription Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Subscription Type"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "subscriptionPrice",
+      "type": "number",
+      "name": "Subscription Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Subscription Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Subscription Ki Fees"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "currency",
+      "type": "string",
+      "name": "Currency",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Currency"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Currency (PKR)"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Supplier Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Supplier Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Supplier Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "companyName",
+      "type": "string",
+      "name": "Company Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Company Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Company Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "phone",
+      "type": "string",
+      "name": "Phone Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Phone Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Phone Number"
+        }
+      ],
+      "icon": "Phone"
+    },
+    {
+      "field": "email",
+      "type": "string",
+      "name": "Email Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Email Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Email"
+        }
+      ],
+      "icon": "Mail"
+    },
+    {
+      "field": "address",
+      "type": "object",
+      "name": "Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Address"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "contactPerson",
+      "type": "object",
+      "name": "Contact Person",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Contact Person"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Contact Person"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "businessType",
+      "type": "string",
+      "name": "Business Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Business Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Business Type"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "taxNumber",
+      "type": "string",
+      "name": "Tax Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Tax Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Tax Number"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "ntnNumber",
+      "type": "string",
+      "name": "NTN Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "NTN Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "NTN Number"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "strnNumber",
+      "type": "string",
+      "name": "STRN Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "STRN Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "STRN Number"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "creditLimit",
+      "type": "number",
+      "name": "Credit Limit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Credit Limit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Credit Limit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "openingBalance",
+      "type": "number",
+      "name": "Opening Balance",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Opening Balance"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Opening Balance"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "openingBalanceDate",
+      "type": "date",
+      "name": "Opening Balance Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Opening Balance Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Opening Balance Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "paymentTerms",
+      "type": "string",
+      "name": "Payment Terms",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Terms"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Terms"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "isActive",
+      "type": "boolean",
+      "name": "Is Active",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Active"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Active Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "isPreferred",
+      "type": "boolean",
+      "name": "Is Preferred",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Preferred"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Preferred Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "rating",
+      "type": "number",
+      "name": "Rating",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Rating"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Rating"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes / Remarks"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "productCategories",
+      "type": "array",
+      "name": "Product Categories",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Product Categories"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Product Categories"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "bankDetails",
+      "type": "object",
+      "name": "Bank Details",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Bank Details"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Bank Details"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "website",
+      "type": "string",
+      "name": "Website",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Website"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Website"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "socialMedia",
+      "type": "object",
+      "name": "Social Media",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Social Media"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Social Media"
+        }
+      ],
+      "icon": "Image"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "user",
+      "type": "objectid",
+      "name": "User",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "User"
+        },
+        {
+          "lng": "hinglish",
+          "name": "User"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Customer Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Customer Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "phone",
+      "type": "string",
+      "name": "Phone Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Phone Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Phone Number"
+        }
+      ],
+      "icon": "Phone"
+    },
+    {
+      "field": "isFavCustomer",
+      "type": "boolean",
+      "name": "Favorite Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Favorite Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Favorite Customer"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "openingBalance",
+      "type": "number",
+      "name": "Opening Balance",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Opening Balance"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Opening Balance"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "openingBalanceDate",
+      "type": "date",
+      "name": "Opening Balance Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Opening Balance Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Opening Balance Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "totalDebt",
+      "type": "number",
+      "name": "Total Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalPaidDebt",
+      "type": "number",
+      "name": "Total Paid Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Paid Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Ada Kiya Gaya Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalOutstandingDebt",
+      "type": "number",
+      "name": "Total Outstanding Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Outstanding Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baki Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalAvailableCredit",
+      "type": "number",
+      "name": "Total Available Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Available Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Available Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalAppliedCredit",
+      "type": "number",
+      "name": "Total Applied Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Applied Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Lagaya Gaya Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "type",
+      "type": "string",
+      "name": "Payment Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Type"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "purchase",
+      "type": "objectid",
+      "name": "Purchase",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Purchase"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "supplier",
+      "type": "objectid",
+      "name": "Supplier",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Supplier"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Supplier"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "stock",
+      "type": "objectid",
+      "name": "Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "quantity",
+      "type": "number",
+      "name": "Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Miqdaar"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "price",
+      "type": "number",
+      "name": "Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Rate"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "totalAmount",
+      "type": "number",
+      "name": "Total Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "paymentNumber",
+      "type": "number",
+      "name": "Payment Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Number"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "paidAmount",
+      "type": "number",
+      "name": "Paid Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Paid Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Ada Kiya Gaya Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "cashAmount",
+      "type": "number",
+      "name": "Cash Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Cash Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Cash Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "digitalAmount",
+      "type": "number",
+      "name": "Digital Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Digital Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Digital / Online Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "appliedCredits",
+      "type": "array",
+      "name": "Applied Credits",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied Credits"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Lagaya Gaya Credit"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "stockReturn",
+      "type": "objectid",
+      "name": "Stock Return",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Stock Return"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Stock Return"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "paymentMethod",
+      "type": "string",
+      "name": "Payment Method",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Method"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ka Tareeqa"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "digitalTransactionId",
+      "type": "string",
+      "name": "Digital Transaction ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Digital Transaction ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Digital Transaction ID"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "paymentMethodDetails",
+      "type": "string",
+      "name": "Payment Method Details",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Method Details"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Details"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "media",
+      "type": "string",
+      "name": "Media / Attachment",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Media / Attachment"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Photo / Attachment"
+        }
+      ],
+      "icon": "Image"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes / Remarks"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "creditAmount",
+      "type": "number",
+      "name": "Credit Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Credit Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Credit Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "purchase",
+      "type": "objectid",
+      "name": "Purchase",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Purchase"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "return",
+      "type": "objectid",
+      "name": "Return",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "appliedToPurchase",
+      "type": "objectid",
+      "name": "Applied To Purchase",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied To Purchase"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Is Purchase Mein Lagaya Gaya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "remainingCredit",
+      "type": "number",
+      "name": "Remaining Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Remaining Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baki Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "appliedAmount",
+      "type": "number",
+      "name": "Applied Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Lagaya Gaya Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "cashedAmount",
+      "type": "number",
+      "name": "Cashed Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Cashed Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Cash Mein Convert Kiya Gaya"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "cashedAt",
+      "type": "date",
+      "name": "Cashed At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Cashed At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Cash Kiya"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "cashedBy",
+      "type": "objectid",
+      "name": "Cashed By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Cashed By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Cash Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "cashedNotes",
+      "type": "string",
+      "name": "Cashed Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Cashed Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Cash Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "paymentTransaction",
+      "type": "objectid",
+      "name": "Payment Transaction",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Transaction"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Transaction"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "supplier",
+      "type": "objectid",
+      "name": "Supplier",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Supplier"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Supplier"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Status"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes / Remarks"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "creditAmount",
+      "type": "number",
+      "name": "Credit Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Credit Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Credit Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "remainingCredit",
+      "type": "number",
+      "name": "Remaining Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Remaining Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baki Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "appliedAmount",
+      "type": "number",
+      "name": "Applied Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Lagaya Gaya Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "sourceSale",
+      "type": "objectid",
+      "name": "Source Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Source Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Source Sale"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "sourcePayment",
+      "type": "objectid",
+      "name": "Source Payment",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Source Payment"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Source Payment"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "appliedToSale",
+      "type": "objectid",
+      "name": "Applied To Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied To Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Is Sale Mein Lagaya Gaya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Status"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "customer",
+      "type": "objectid",
+      "name": "Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Customer"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes / Remarks"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Warehouse Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Warehouse Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Warehouse Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "location",
+      "type": "string",
+      "name": "Location",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Location"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Location"
+        }
+      ],
+      "icon": "MapPin"
+    },
+    {
+      "field": "contact",
+      "type": "string",
+      "name": "Contact Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Contact Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Contact Number"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "entityType",
+      "type": "string",
+      "name": "Entity Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Entity Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Entity Type"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "entity",
+      "type": "objectid",
+      "name": "Entity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Entity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Entity"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "amount",
+      "type": "number",
+      "name": "Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "paymentMethod",
+      "type": "string",
+      "name": "Payment Method",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Method"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ka Tareeqa"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "cashAmount",
+      "type": "number",
+      "name": "Cash Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Cash Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Cash Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "digitalAmount",
+      "type": "number",
+      "name": "Digital Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Digital Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Online Amount"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "digitalPaymentMethod",
+      "type": "string",
+      "name": "Digital Payment Method",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Digital Payment Method"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Digital Payment Method"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "transactionId",
+      "type": "string",
+      "name": "Transaction ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transaction ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transaction ID"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "category",
+      "type": "string",
+      "name": "Expense Category",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Expense Category"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kharche Ka Category"
+        }
+      ],
+      "icon": "Tag"
+    },
+    {
+      "field": "proofImage",
+      "type": "string",
+      "name": "Proof Image",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Proof Image"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Proof Photo"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "expenseDate",
+      "type": "date",
+      "name": "Expense Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Expense Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kharche Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Branch Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "location",
+      "type": "string",
+      "name": "Location",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Location"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Location"
+        }
+      ],
+      "icon": "MapPin"
+    },
+    {
+      "field": "contact",
+      "type": "string",
+      "name": "Contact Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Contact Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Contact Number"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Salesman Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Salesman Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Salesman Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "phone",
+      "type": "string",
+      "name": "Phone Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Phone Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Phone Number"
+        }
+      ],
+      "icon": "Phone"
+    },
+    {
+      "field": "branch",
+      "type": "objectid",
+      "name": "Branch",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Product Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Product Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Product Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "description",
+      "type": "string",
+      "name": "Description",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Description"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Tafseel / Description"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "categories",
+      "type": "array",
+      "name": "Categories",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Categories"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Categories"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "subcategories",
+      "type": "array",
+      "name": "Sub Categories",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sub Categories"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Sub Categories"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "isStandalone",
+      "type": "boolean",
+      "name": "Is Standalone Product",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Standalone Product"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Standalone Product Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "size",
+      "type": "string",
+      "name": "Size",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Size"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Size"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "design",
+      "type": "string",
+      "name": "Design",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Design"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Design"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "unit",
+      "type": "string",
+      "name": "Unit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Unit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Unit"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "length",
+      "type": "number",
+      "name": "Length",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Length"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Length"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "purchasePrice",
+      "type": "number",
+      "name": "Purchase Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Khareed Price"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "salePrice",
+      "type": "number",
+      "name": "Sale Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sale Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Bechne Ka Price"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "colour",
+      "type": "string",
+      "name": "Colour",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Colour"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Color"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "material",
+      "type": "string",
+      "name": "Material",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Material"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Material"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "media",
+      "type": "array",
+      "name": "Media / Images",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Media / Images"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Photos"
+        }
+      ],
+      "icon": "Image"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "stockSetting",
+      "type": "string",
+      "name": "Stock Setting",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Stock Setting"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Stock Setting"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "product",
+      "type": "objectid",
+      "name": "Product",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Product"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Product"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "size",
+      "type": "string",
+      "name": "Size",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Size"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Size"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "design",
+      "type": "string",
+      "name": "Design",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Design"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Design"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "unit",
+      "type": "string",
+      "name": "Unit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Unit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Unit"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "length",
+      "type": "number",
+      "name": "Length",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Length"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Length"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "width",
+      "type": "number",
+      "name": "Width",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Width"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Chaurai"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "purchasePrice",
+      "type": "number",
+      "name": "Purchase Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Khareed Price"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "salePrice",
+      "type": "number",
+      "name": "Sale Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sale Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Bechne Ka Price"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "colour",
+      "type": "string",
+      "name": "Colour",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Colour"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Color"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "material",
+      "type": "string",
+      "name": "Material",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Material"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Material"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "media",
+      "type": "array",
+      "name": "Media / Images",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Media / Images"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Photos"
+        }
+      ],
+      "icon": "Image"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Category Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Category Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Category Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Subcategory Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Subcategory Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Subcategory Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "category",
+      "type": "objectid",
+      "name": "Category",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Category"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Category"
+        }
+      ],
+      "icon": "Tag"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "barcode",
+      "type": "objectid",
+      "name": "Barcode",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Barcode"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Barcode"
+        }
+      ],
+      "icon": "ScanLine"
+    },
+    {
+      "field": "supplier",
+      "type": "objectid",
+      "name": "Supplier",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Supplier"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Supplier"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "purchase",
+      "type": "objectid",
+      "name": "Purchase",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Purchase"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "parentInitialQuantity",
+      "type": "number",
+      "name": "Parent Initial Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Parent Initial Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Shuruati Miqdaar"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "quantity",
+      "type": "number",
+      "name": "Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Miqdaar"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "price",
+      "type": "number",
+      "name": "Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Price"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "pricePerUnit",
+      "type": "number",
+      "name": "Price Per Unit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Price Per Unit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Ek Unit Ka Rate"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "locationType",
+      "type": "string",
+      "name": "Location Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Location Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Location Type (Warehouse/Branch)"
+        }
+      ],
+      "icon": "MapPin"
+    },
+    {
+      "field": "location",
+      "type": "objectid",
+      "name": "Location",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Location"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Location"
+        }
+      ],
+      "icon": "MapPin"
+    },
+    {
+      "field": "purchaseDate",
+      "type": "date",
+      "name": "Purchase Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Khareed Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "addedAt",
+      "type": "date",
+      "name": "Added At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Add Kiya"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "dueDate",
+      "type": "date",
+      "name": "Due Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Due Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Due Date"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "isParentStock",
+      "type": "boolean",
+      "name": "Is Parent Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Parent Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Stock Hai"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "parentStock",
+      "type": "objectid",
+      "name": "Parent Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Parent Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "transferedQuantity",
+      "type": "number",
+      "name": "Transferred Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transferred Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transfer Kiya Gaya Miqdaar"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "transferedDate",
+      "type": "date",
+      "name": "Transferred Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transferred Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transfer Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "transferedBy",
+      "type": "objectid",
+      "name": "Transferred By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transferred By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Transfer Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "transferReason",
+      "type": "string",
+      "name": "Transfer Reason",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transfer Reason"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transfer Ka Reason"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "receivedFromType",
+      "type": "string",
+      "name": "Received From Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Received From Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kahan Se Aaya"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "receivedFrom",
+      "type": "objectid",
+      "name": "Received From",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Received From"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kahan Se Mila"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes / Remarks"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "returnNotes",
+      "type": "string",
+      "name": "Return Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "returnDate",
+      "type": "date",
+      "name": "Return Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "returnedBy",
+      "type": "objectid",
+      "name": "Returned By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Return Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "returnedReason",
+      "type": "string",
+      "name": "Return Reason",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Reason"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Ka Reason"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "purchaseReturn",
+      "type": "objectid",
+      "name": "Purchase Return",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase Return"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Purchase Return"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Kiya"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "user",
+      "type": "objectid",
+      "name": "User",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "User"
+        },
+        {
+          "lng": "hinglish",
+          "name": "User"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "action",
+      "type": "string",
+      "name": "Action",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Action"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kiya Gaya Amal"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "timeStamp",
+      "type": "date",
+      "name": "Timestamp",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Timestamp"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Time Kab Hua"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "details",
+      "type": "string",
+      "name": "Details",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Details"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Details"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "filename",
+      "type": "string",
+      "name": "Filename",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Filename"
+        },
+        {
+          "lng": "hinglish",
+          "name": "File Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Haalat"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "fileSize",
+      "type": "number",
+      "name": "File Size",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "File Size"
+        },
+        {
+          "lng": "hinglish",
+          "name": "File Ka Size"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "s3Key",
+      "type": "string",
+      "name": "S3 Key",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "S3 Key"
+        },
+        {
+          "lng": "hinglish",
+          "name": "S3 Key"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "s3Url",
+      "type": "string",
+      "name": "S3 URL",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "S3 URL"
+        },
+        {
+          "lng": "hinglish",
+          "name": "S3 URL"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "downloadUrl",
+      "type": "string",
+      "name": "Download URL",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Download URL"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Download Link"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "errorMessage",
+      "type": "string",
+      "name": "Error Message",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Error Message"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Error Message"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "createdBy",
+      "type": "objectid",
+      "name": "Created By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Banaya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "createdAt",
+      "type": "date",
+      "name": "Created At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Banaya"
+        }
+      ],
+      "icon": "CalendarPlus"
+    },
+    {
+      "field": "completedAt",
+      "type": "date",
+      "name": "Completed At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Completed At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Mukammal Hua"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "collections",
+      "type": "array",
+      "name": "Collections",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Collections"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Collections"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "variant",
+      "type": "objectid",
+      "name": "Variant",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Variant"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Variant"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "product",
+      "type": "objectid",
+      "name": "Product",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Product"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Product"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "barcodeNumber",
+      "type": "number",
+      "name": "Barcode Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Barcode Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Barcode Number"
+        }
+      ],
+      "icon": "ScanLine"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "branch",
+      "type": "objectid",
+      "name": "Branch",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "barcode",
+      "type": "objectid",
+      "name": "Barcode",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Barcode"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Barcode"
+        }
+      ],
+      "icon": "ScanLine"
+    },
+    {
+      "field": "stock",
+      "type": "array",
+      "name": "Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "quantity",
+      "type": "number",
+      "name": "Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Miqdaar"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "returned",
+      "type": "boolean",
+      "name": "Returned",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "returnedBy",
+      "type": "objectid",
+      "name": "Returned By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Wapas Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "returnedReason",
+      "type": "string",
+      "name": "Return Reason",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Reason"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Karne Ka Wajah"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "returnedPrice",
+      "type": "number",
+      "name": "Returned Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Ki Qeemat"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "returnedDate",
+      "type": "date",
+      "name": "Returned Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "returnedNotes",
+      "type": "string",
+      "name": "Return Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Ki Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "debtAmount",
+      "type": "number",
+      "name": "Debt Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Debt Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Qarz Ki Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "remainingDebt",
+      "type": "number",
+      "name": "Remaining Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Remaining Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baqi Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "paidAmount",
+      "type": "number",
+      "name": "Paid Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Paid Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Ada Shuda Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "sourceSale",
+      "type": "objectid",
+      "name": "Source Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Source Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Sale Ka Source"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "sourcePayment",
+      "type": "objectid",
+      "name": "Source Payment",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Source Payment"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ka Source"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Haalat"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "customer",
+      "type": "objectid",
+      "name": "Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Grahak"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "dueDate",
+      "type": "date",
+      "name": "Due Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Due Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Akhri Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "user",
+      "type": "objectid",
+      "name": "User",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "User"
+        },
+        {
+          "lng": "hinglish",
+          "name": "User"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Customer Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Grahak Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "phone",
+      "type": "string",
+      "name": "Phone",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Phone Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Phone Number"
+        }
+      ],
+      "icon": "Phone"
+    },
+    {
+      "field": "isFavCustomer",
+      "type": "boolean",
+      "name": "Favorite Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Favorite Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Pasandeeda Grahak"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "openingBalance",
+      "type": "number",
+      "name": "Opening Balance",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Opening Balance"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Shuruaati Balance"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "openingBalanceDate",
+      "type": "date",
+      "name": "Opening Balance Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Opening Balance Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Balance Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "totalDebt",
+      "type": "number",
+      "name": "Total Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalPaidDebt",
+      "type": "number",
+      "name": "Total Paid Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Paid Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Ada Shuda Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalOutstandingDebt",
+      "type": "number",
+      "name": "Outstanding Debt",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Outstanding Debt"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baqi Qarz"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalAvailableCredit",
+      "type": "number",
+      "name": "Available Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Available Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Mojooda Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "totalAppliedCredit",
+      "type": "number",
+      "name": "Applied Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Istemaal Shuda Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "paymentStatus",
+      "type": "string",
+      "name": "Payment Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ki Haalat"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "customer",
+      "type": "objectid",
+      "name": "Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Grahak"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "sale",
+      "type": "objectid",
+      "name": "Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Sale"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "totalAmount",
+      "type": "number",
+      "name": "Total Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "paidAmount",
+      "type": "number",
+      "name": "Paid Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Paid Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Ada Shuda Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "amountLeft",
+      "type": "number",
+      "name": "Amount Left",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Amount Left"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baqi Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "credit",
+      "type": "number",
+      "name": "Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Credit"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "paymentMethod",
+      "type": "string",
+      "name": "Payment Method",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Method"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Adaigi Ka Tareeqa"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "transactionId",
+      "type": "string",
+      "name": "Transaction ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transaction ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transaction ID"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "paymentMethodDetails",
+      "type": "string",
+      "name": "Payment Method Details",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Method Details"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ki Tafseelat"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "media",
+      "type": "string",
+      "name": "Media",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Media"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Media"
+        }
+      ],
+      "icon": "Image"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "paymentCount",
+      "type": "number",
+      "name": "Payment Count",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Count"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payments Ki Ginti"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "installments",
+      "type": "array",
+      "name": "Installments",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Installments"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Qistain"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "refundsToCustomer",
+      "type": "array",
+      "name": "Refunds To Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Refunds To Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Customer Ko Wapas Paisay"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "timeStamp",
+      "type": "date",
+      "name": "Timestamp",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Timestamp"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Time Stamp"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "requestId",
+      "type": "string",
+      "name": "Request ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Request ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Request ID"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "apiName",
+      "type": "string",
+      "name": "API Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "API Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "API Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "port",
+      "type": "number",
+      "name": "Port",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Port"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Port"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "type",
+      "type": "string",
+      "name": "Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Type"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "statusCode",
+      "type": "number",
+      "name": "Status Code",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status Code"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Status Code"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "request",
+      "type": "object",
+      "name": "Request",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Request"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Request Data"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "response",
+      "type": "object",
+      "name": "Response",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Response"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Response Data"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "benchmark",
+      "type": "object",
+      "name": "Benchmark",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Benchmark"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Performance Time"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "startTime",
+      "type": "string",
+      "name": "Start Time",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Start Time"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Shuru Hone Ka Waqt"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "endTime",
+      "type": "string",
+      "name": "End Time",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "End Time"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Khatam Hone Ka Waqt"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "executionTime",
+      "type": "string",
+      "name": "Execution Time",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Execution Time"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Execution Time"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "auditApp",
+      "type": "string",
+      "name": "Audit App",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Audit App"
+        },
+        {
+          "lng": "hinglish",
+          "name": "App Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "appVersion",
+      "type": "string",
+      "name": "App Version",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "App Version"
+        },
+        {
+          "lng": "hinglish",
+          "name": "App Version"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "ip",
+      "type": "string",
+      "name": "IP Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "IP Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "IP Address"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "customSaleId",
+      "type": "string",
+      "name": "Sale ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sale ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Sale ID"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "branch",
+      "type": "objectid",
+      "name": "Branch",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "warehouse",
+      "type": "objectid",
+      "name": "Warehouse",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Warehouse"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Warehouse"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "salesman",
+      "type": "objectid",
+      "name": "Salesman",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Salesman"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Salesman"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "customer",
+      "type": "objectid",
+      "name": "Customer",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Grahak"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "isParentSale",
+      "type": "boolean",
+      "name": "Is Parent Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Parent Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Sale Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "parentSale",
+      "type": "objectid",
+      "name": "Parent Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Parent Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Sale"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "paymentStatus",
+      "type": "string",
+      "name": "Payment Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ki Haalat"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "saleLines",
+      "type": "array",
+      "name": "Sale Lines",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sale Lines"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Sale Items"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "subTotal",
+      "type": "number",
+      "name": "Subtotal",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Subtotal"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Subtotal"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "discount",
+      "type": "number",
+      "name": "Discount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Discount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Discount"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "favExtraDiscount",
+      "type": "number",
+      "name": "Extra Discount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Extra Discount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Extra Discount"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "gstEnabled",
+      "type": "boolean",
+      "name": "GST Enabled",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "GST Enabled"
+        },
+        {
+          "lng": "hinglish",
+          "name": "GST On Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "gstPercentage",
+      "type": "number",
+      "name": "GST Percentage",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "GST Percentage"
+        },
+        {
+          "lng": "hinglish",
+          "name": "GST Percentage"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "gstAmount",
+      "type": "number",
+      "name": "GST Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "GST Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "GST Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "otherCharges",
+      "type": "array",
+      "name": "Other Charges",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Other Charges"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Extra Charges"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "grandTotal",
+      "type": "number",
+      "name": "Grand Total",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Grand Total"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Raqam"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "customerPayment",
+      "type": "array",
+      "name": "Customer Payments",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Customer Payments"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Customer Payments"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "createCredit",
+      "type": "boolean",
+      "name": "Create Credit",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Create Credit"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Credit Banana Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "totalPaidAmount",
+      "type": "number",
+      "name": "Total Paid Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Paid Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Total Ada Shuda Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "lastPaymentDate",
+      "type": "date",
+      "name": "Last Payment Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Last Payment Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Aakhri Payment Tareekh"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "dueDate",
+      "type": "date",
+      "name": "Due Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Due Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Aakhri Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "isOverdue",
+      "type": "boolean",
+      "name": "Is Overdue",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Overdue"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Late Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "email",
+      "type": "string",
+      "name": "Email",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Email"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Email"
+        }
+      ],
+      "icon": "Mail"
+    },
+    {
+      "field": "status",
+      "type": "boolean",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Status"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "type",
+      "type": "string",
+      "name": "Purchase Type",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase Type"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Khareed Ki Type"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "referenceNumber",
+      "type": "string",
+      "name": "Reference Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Reference Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Refrence Number"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "supplier",
+      "type": "objectid",
+      "name": "Supplier",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Supplier"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Supplier"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "totalAmount",
+      "type": "number",
+      "name": "Total Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Total Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kul Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "paidAmount",
+      "type": "number",
+      "name": "Paid Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Paid Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Ada Shuda Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "remainingAmount",
+      "type": "number",
+      "name": "Remaining Amount",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Remaining Amount"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Baqi Raqam"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "paymentStatus",
+      "type": "string",
+      "name": "Payment Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Payment Ki Haalat"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "paymentMethod",
+      "type": "string",
+      "name": "Payment Method",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Method"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Adaigi Ka Tareeqa"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "transactionId",
+      "type": "string",
+      "name": "Transaction ID",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transaction ID"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transaction ID"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "customPaymentMethod",
+      "type": "string",
+      "name": "Custom Payment Method",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Custom Payment Method"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Custom Payment Method"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "paymentDueDate",
+      "type": "date",
+      "name": "Payment Due Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Payment Due Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Adaigi Ki Akhri Tareekh"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "warehouse",
+      "type": "objectid",
+      "name": "Warehouse",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Warehouse"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Warehouse"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "branch",
+      "type": "objectid",
+      "name": "Branch",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Haalat"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "purchase",
+      "type": "objectid",
+      "name": "Purchase",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Purchase"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Purchase"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "stock",
+      "type": "objectid",
+      "name": "Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "returnQuantity",
+      "type": "number",
+      "name": "Return Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Ki Gayi Quantity"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "returnPrice",
+      "type": "number",
+      "name": "Return Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Ki Qeemat"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "notes",
+      "type": "string",
+      "name": "Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "returnedBy",
+      "type": "objectid",
+      "name": "Returned By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Return Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "inventoryPayment",
+      "type": "objectid",
+      "name": "Inventory Payment",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Inventory Payment"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Inventory Payment"
+        }
+      ],
+      "icon": "CreditCard"
+    },
+    {
+      "field": "appliedCredits",
+      "type": "array",
+      "name": "Applied Credits",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Applied Credits"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Use Kiya Gaya Credit"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "returnDate",
+      "type": "date",
+      "name": "Return Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Return Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "sale",
+      "type": "objectid",
+      "name": "Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Sale"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "parentSale",
+      "type": "objectid",
+      "name": "Parent Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Parent Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Sale"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "childSale",
+      "type": "objectid",
+      "name": "Child Sale",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Child Sale"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Child Sale"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "branch",
+      "type": "objectid",
+      "name": "Branch",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "updatedBy",
+      "type": "objectid",
+      "name": "Updated By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Updated By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Update Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "updateReason",
+      "type": "string",
+      "name": "Update Reason",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Update Reason"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Update Ki Wajah"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "beforeUpdate",
+      "type": "object",
+      "name": "Before Update",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Before Update"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Update Se Pehle"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "afterUpdate",
+      "type": "object",
+      "name": "After Update",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "After Update"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Update Ke Baad"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "changes",
+      "type": "object",
+      "name": "Changes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Changes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Tabdiliyan"
+        }
+      ],
+      "icon": "Box"
+    },
+    {
+      "field": "updateCount",
+      "type": "number",
+      "name": "Update Count",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Update Count"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Update Gintee"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "ipAddress",
+      "type": "string",
+      "name": "IP Address",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "IP Address"
+        },
+        {
+          "lng": "hinglish",
+          "name": "IP Address"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "userAgent",
+      "type": "string",
+      "name": "User Agent",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "User Agent"
+        },
+        {
+          "lng": "hinglish",
+          "name": "User Agent"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "name",
+      "type": "string",
+      "name": "Role Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Role Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Role Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "permissions",
+      "type": "array",
+      "name": "Permissions",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Permissions"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Permissions"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "createdBy",
+      "type": "objectid",
+      "name": "Created By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Banaya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "taxPercentage",
+      "type": "number",
+      "name": "Tax Percentage",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Tax Percentage"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Tax Percentage"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "isActive",
+      "type": "boolean",
+      "name": "Is Active",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Active"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Active Hai Ya Nahi"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "direction",
+      "type": "string",
+      "name": "Transfer Direction",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transfer Direction"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transfer Ki Direction"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "warehouse",
+      "type": "objectid",
+      "name": "Warehouse",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Warehouse"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Warehouse"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "branch",
+      "type": "objectid",
+      "name": "Branch",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Branch"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Branch"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "parentStock",
+      "type": "objectid",
+      "name": "Parent Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Parent Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Parent Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "transferDate",
+      "type": "date",
+      "name": "Transfer Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transfer Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transfer Ki Tareekh"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "quantity",
+      "type": "number",
+      "name": "Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Quantity"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "transferStatus",
+      "type": "string",
+      "name": "Transfer Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Transfer Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Transfer Ki Haalat"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "childStock",
+      "type": "objectid",
+      "name": "Child Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Child Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Naya Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "reason",
+      "type": "string",
+      "name": "Reason",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Reason"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wajah"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Hua Hai"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "user",
+      "type": "objectid",
+      "name": "User",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "User"
+        },
+        {
+          "lng": "hinglish",
+          "name": "User"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "action",
+      "type": "string",
+      "name": "Action",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Action"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kaam / Action"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "timeStamp",
+      "type": "date",
+      "name": "Timestamp",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Timestamp"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Waqt"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "details",
+      "type": "string",
+      "name": "Details",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Details"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Details"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "filename",
+      "type": "string",
+      "name": "File Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "File Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "File Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Haalat"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "fileSize",
+      "type": "number",
+      "name": "File Size",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "File Size"
+        },
+        {
+          "lng": "hinglish",
+          "name": "File Size"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "s3Key",
+      "type": "string",
+      "name": "S3 Key",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "S3 Key"
+        },
+        {
+          "lng": "hinglish",
+          "name": "S3 Key"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "s3Url",
+      "type": "string",
+      "name": "S3 URL",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "S3 URL"
+        },
+        {
+          "lng": "hinglish",
+          "name": "S3 URL"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "downloadUrl",
+      "type": "string",
+      "name": "Download URL",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Download URL"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Download Link"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "errorMessage",
+      "type": "string",
+      "name": "Error Message",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Error Message"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Error Message"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "createdBy",
+      "type": "objectid",
+      "name": "Created By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Banaya Kisne"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "createdAt",
+      "type": "date",
+      "name": "Created At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Banaya Gaya"
+        }
+      ],
+      "icon": "CalendarPlus"
+    },
+    {
+      "field": "completedAt",
+      "type": "date",
+      "name": "Completed At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Completed At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Mukammal Hua"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "collections",
+      "type": "array",
+      "name": "Collections",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Collections"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Collections"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "filename",
+      "type": "string",
+      "name": "File Name",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "File Name"
+        },
+        {
+          "lng": "hinglish",
+          "name": "File Ka Naam"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "name": "Status",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Status"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Haalat"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "fileSize",
+      "type": "number",
+      "name": "File Size",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "File Size"
+        },
+        {
+          "lng": "hinglish",
+          "name": "File Size"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "s3Key",
+      "type": "string",
+      "name": "S3 Key",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "S3 Key"
+        },
+        {
+          "lng": "hinglish",
+          "name": "S3 Key"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "s3Url",
+      "type": "string",
+      "name": "S3 URL",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "S3 URL"
+        },
+        {
+          "lng": "hinglish",
+          "name": "S3 URL"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "downloadUrl",
+      "type": "string",
+      "name": "Download URL",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Download URL"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Download Link"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "errorMessage",
+      "type": "string",
+      "name": "Error Message",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Error Message"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Error Message"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "createdBy",
+      "type": "objectid",
+      "name": "Created By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Banaya Kisne"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "createdAt",
+      "type": "date",
+      "name": "Created At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Created At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Banaya Gaya"
+        }
+      ],
+      "icon": "CalendarPlus"
+    },
+    {
+      "field": "completedAt",
+      "type": "date",
+      "name": "Completed At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Completed At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Mukammal Hua"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "collections",
+      "type": "array",
+      "name": "Collections",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Collections"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Collections"
+        }
+      ],
+      "icon": "List"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "variant",
+      "type": "objectid",
+      "name": "Variant",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Variant"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Variant"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "product",
+      "type": "objectid",
+      "name": "Product",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Product"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Product"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "barcodeNumber",
+      "type": "number",
+      "name": "Barcode Number",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Barcode Number"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Barcode Number"
+        }
+      ],
+      "icon": "ScanLine"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    },
+    {
+      "field": "warehouse",
+      "type": "objectid",
+      "name": "Warehouse",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Warehouse"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Warehouse"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "barcode",
+      "type": "objectid",
+      "name": "Barcode",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Barcode"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Barcode"
+        }
+      ],
+      "icon": "ScanLine"
+    },
+    {
+      "field": "stock",
+      "type": "array",
+      "name": "Stock",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Stock"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Stock"
+        }
+      ],
+      "icon": "Package"
+    },
+    {
+      "field": "quantity",
+      "type": "number",
+      "name": "Quantity",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Quantity"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Quantity"
+        }
+      ],
+      "icon": "Hash"
+    },
+    {
+      "field": "addedBy",
+      "type": "objectid",
+      "name": "Added By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Added By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Add Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "organization",
+      "type": "objectid",
+      "name": "Organization",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Organization"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Organization"
+        }
+      ],
+      "icon": "Building"
+    },
+    {
+      "field": "isDeleted",
+      "type": "boolean",
+      "name": "Is Deleted",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Is Deleted"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Delete Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "returned",
+      "type": "boolean",
+      "name": "Returned",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Wapas Kiya Gaya"
+        }
+      ],
+      "icon": "CheckCircle"
+    },
+    {
+      "field": "returnedBy",
+      "type": "objectid",
+      "name": "Returned By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Return Kiya"
+        }
+      ],
+      "icon": "User"
+    },
+    {
+      "field": "returnedReason",
+      "type": "string",
+      "name": "Returned Reason",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned Reason"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Ka Reason"
+        }
+      ],
+      "icon": "Type"
+    },
+    {
+      "field": "returnedPrice",
+      "type": "number",
+      "name": "Returned Price",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned Price"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Price"
+        }
+      ],
+      "icon": "DollarSign"
+    },
+    {
+      "field": "returnedDate",
+      "type": "date",
+      "name": "Returned Date",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned Date"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Date"
+        }
+      ],
+      "icon": "Calendar"
+    },
+    {
+      "field": "returnedNotes",
+      "type": "string",
+      "name": "Returned Notes",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Returned Notes"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Return Notes"
+        }
+      ],
+      "icon": "FileText"
+    },
+    {
+      "field": "deletedAt",
+      "type": "date",
+      "name": "Deleted At",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted At"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kab Delete Hua"
+        }
+      ],
+      "icon": "CalendarX"
+    },
+    {
+      "field": "deletedBy",
+      "type": "objectid",
+      "name": "Deleted By",
+      "translations": [
+        {
+          "lng": "english",
+          "name": "Deleted By"
+        },
+        {
+          "lng": "hinglish",
+          "name": "Kisne Delete Kiya"
+        }
+      ],
+      "icon": "Trash2"
+    }
+  ]

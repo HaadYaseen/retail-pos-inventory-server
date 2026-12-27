@@ -1,0 +1,32 @@
+{
+    "root": true,
+    "env": {
+        "node": true,
+        "es2021": true
+    },
+    "plugins": [
+        "security",
+        "prettier"
+    ],
+    "extends": [
+        "standard",
+        "prettier"
+    ],
+    "parserOptions": {
+        "ecmaVersion": "latest"
+    },
+    "rules": {
+        "camelcase": "off",
+        "indent": "off",
+        "lines-between-class-members": "off",
+        "no-case-declarations": "off",
+        "no-console": "off",
+        "no-undef": "off",
+        "no-unused-vars": "off",
+        "no-useless-catch": "off",
+        "object-shorthand": "off",
+        "one-var": "off",
+        "prefer-const": "off",
+        "spaced-comment": "off"
+    }
+}
